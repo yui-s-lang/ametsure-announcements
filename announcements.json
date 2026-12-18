@@ -1,3 +1,12 @@
 {
-  "announcements": []
+  "announcements": [
+    {
+      "id": "test-2026-12-notice-001",
+      "title": "お知らせ配信テスト",
+      "body": "GitHub Pagesからのお知らせ配信を確認しています。",
+      "requires_consent": false,
+      "is_published": true,
+      "published_at": "2026-12-18T00:00:00Z"
+    }
+  ]
 }
