@@ -1,11 +1,11 @@
 {
   "announcements": [
     {
-      "id": "test-2026-12-consent-001",
-      "title": "再同意機能のテスト",
-      "body": "利用規約・プライバシーポリシーの再同意機能を検証しています。実際の規約改定ではありません。",
+      "id": "test-2026-12-consent-002",
+      "title": "再同意保持テスト",
+      "body": "公開停止後も再同意の要求が維持されることを確認しています。",
       "requires_consent": true,
-      "is_published": false,
+      "is_published": true,
       "published_at": "2026-12-18T00:00:00Z"
     }
   ]
