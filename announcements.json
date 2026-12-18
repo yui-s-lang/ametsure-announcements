@@ -5,7 +5,7 @@
       "title": "再同意機能のテスト",
       "body": "利用規約・プライバシーポリシーの再同意機能を検証しています。実際の規約改定ではありません。",
       "requires_consent": true,
-      "is_published": true,
+      "is_published": false,
       "published_at": "2026-12-18T00:00:00Z"
     }
   ]
