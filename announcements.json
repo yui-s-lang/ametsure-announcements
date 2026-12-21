@@ -1,12 +1,3 @@
 {
-  "announcements": [
-    {
-      "id": "test-2026-12-consent-003",
-      "title": "再同意保持テスト",
-      "body": "公開停止後も再同意の要求が維持されることを確認しています。",
-      "requires_consent": true,
-      "is_published": false,
-      "published_at": "2026-12-18T00:00:00Z"
-    }
-  ]
+  "announcements": []
 }
